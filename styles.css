@@ -55,6 +55,7 @@ a:hover { color: var(--amber); }
 
 .skip { position: absolute; left: -9999px; top: 0.5rem; background: var(--ink); color: var(--paper); padding: 0.5rem 0.75rem; }
 .skip:focus { left: 0.5rem; z-index: 10; }
+.skip:hover { color: var(--amber-light); }
 
 h1, h2, h3 { margin: 0; font-weight: 750; letter-spacing: -0.02em; line-height: 1.1; text-wrap: balance; }
 p { margin: 0; text-wrap: pretty; }
@@ -159,7 +160,7 @@ p { margin: 0; text-wrap: pretty; }
 .frame[data-frame="8"] img { object-position: 0% 50%; } /* 1557: crop out the artwork on the island */
 .frame-no {
   display: block;
-  font: 500 0.68rem/1 var(--mono);
+  font: 500 0.75rem/1 var(--mono);
   color: rgba(227,230,225,0.6);
   margin-bottom: 0.3rem;
 }
@@ -172,8 +173,15 @@ p { margin: 0; text-wrap: pretty; }
 .is-playing .frame.is-ready img { filter: none; transform: none; }
 
 /* Section rules sit inside the gutters, aligned with the content */
-.ruled {
-  background: linear-gradient(var(--rule), var(--rule)) no-repeat center top / calc(100% - 2 * var(--gutter)) 1px;
+.ruled { position: relative; }
+.ruled::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: var(--gutter);
+  right: var(--gutter);
+  height: 1px;
+  background: var(--rule);
 }
 
 /* Clients */
@@ -214,8 +222,8 @@ p { margin: 0; text-wrap: pretty; }
   margin: 1rem 0 0;
   padding: 1rem 1.1rem;
   background: var(--paper);
-  border-left: 3px solid var(--amber);
-  border-radius: 0 6px 6px 0;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
   overflow-x: auto;
   font: 400 0.82rem/1.6 var(--mono);
   color: var(--ink);
