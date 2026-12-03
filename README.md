@@ -22,7 +22,7 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 1. In Loops: **Forms**, create a form, and copy its form ID from the form endpoint
    (`https://app.loops.so/api/newsletter-form/<form ID>`).
-2. In `index.html`, replace both `data-loops-form-id="YOUR_LOOPS_FORM_ID"` with that ID.
+2. In `index.html`, set both `data-loops-form-id` attributes to that ID (currently set).
 3. Optional: in Loops, turn on double opt-in, and add a contact property `source` if you
    want to see which sign-ups came from this page (the form sends `source=fotoree.com`).
 
