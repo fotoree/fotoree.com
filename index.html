@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>fotoree: client galleries you can script</title>
+  <meta name="description" content="An open-source portfolio and photo delivery app for photographers who write code. Push an export from the terminal, send clients a private gallery, and build on it with an API.">
+  <meta property="og:title" content="fotoree: client galleries you can script">
+  <meta property="og:description" content="Open-source portfolio and client galleries for photographers who write code.">
+  <meta property="og:image" content="https://fotoree.com/img/og.jpg">
+  <meta property="og:url" content="https://fotoree.com">
+  <meta name="theme-color" content="#E3E6E1">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header wrap">
+    <a class="wordmark" href="/" aria-label="fotoree home">fotoree</a>
+    <a class="header-link" href="#waitlist">Join the waitlist</a>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Client galleries you can script.</h1>
+        <p class="lede">fotoree is an open-source portfolio and photo delivery app for photographers who write code. Push an export from the terminal, send clients a private gallery, and build on it with an API.</p>
+
+        <form class="waitlist" id="waitlist" data-loops-form-id="YOUR_LOOPS_FORM_ID" novalidate>
+          <label for="email-hero">Email address</label>
+          <div class="waitlist-row">
+            <input id="email-hero" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <button type="submit">Join the waitlist</button>
+          </div>
+          <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="form-note" data-status aria-live="polite">One email when fotoree launches, plus the occasional build note. Unsubscribe any time.</p>
+        </form>
+      </div>
+
+      <figure class="sheet" aria-label="A folder of photos being pushed to a gallery with the fotoree command line">
+        <div class="terminal" role="img" aria-label="Terminal output: 8 images uploaded to the autumn gallery, all ready.">
+          <pre data-terminal><span class="prompt">$</span> npx fotoree push ./export -g autumn --wait
+8 images in ./export → autumn
+<span class="line" data-frame="1">[1/8] <span class="ok">ready</span> IMG_0600.jpg</span>
+<span class="line" data-frame="2">[2/8] <span class="ok">ready</span> IMG_1036.jpg</span>
+<span class="line" data-frame="3">[3/8] <span class="ok">ready</span> IMG_1037.jpg</span>
+<span class="line" data-frame="4">[4/8] <span class="ok">ready</span> IMG_1154.jpg</span>
+<span class="line" data-frame="5">[5/8] <span class="ok">ready</span> IMG_1288.jpg</span>
+<span class="line" data-frame="6">[6/8] <span class="ok">ready</span> IMG_1395.jpg</span>
+<span class="line" data-frame="7">[7/8] <span class="ok">ready</span> IMG_1441.jpg</span>
+<span class="line" data-frame="8">[8/8] <span class="ok">ready</span> IMG_1557_01.jpg</span>
+<span class="line" data-frame="done">Done: 8 uploaded, 0 skipped, 0 failed.</span></pre>
+        </div>
+        <ol class="frames">
+          <li class="frame" data-frame="1"><span class="frame-no">0600</span><img src="/img/photo-0600-640.webp" alt="" width="640" height="427"></li>
+          <li class="frame" data-frame="2"><span class="frame-no">1036</span><img src="/img/photo-1036-640.webp" alt="" width="640" height="959"></li>
+          <li class="frame" data-frame="3"><span class="frame-no">1037</span><img src="/img/photo-1037-640.webp" alt="" width="640" height="427"></li>
+          <li class="frame" data-frame="4"><span class="frame-no">1154</span><img src="/img/photo-1154-640.webp" alt="" width="640" height="959"></li>
+          <li class="frame" data-frame="5"><span class="frame-no">1288</span><img src="/img/photo-1288-640.webp" alt="" width="640" height="423"></li>
+          <li class="frame" data-frame="6"><span class="frame-no">1395</span><img src="/img/photo-1395-640.webp" alt="" width="640" height="427"></li>
+          <li class="frame" data-frame="7"><span class="frame-no">1441</span><img src="/img/photo-1441-640.webp" alt="" width="640" height="427"></li>
+          <li class="frame" data-frame="8"><span class="frame-no">1557</span><img src="/img/photo-1557_01-640.webp" alt="" width="640" height="427"></li>
+        </ol>
+      </figure>
+    </section>
+
+    <section class="clients wrap ruled" aria-labelledby="clients-title">
+      <figure class="clients-photo">
+        <img src="/img/photo-1560_01-1280.webp" srcset="/img/photo-1560_01-640.webp 640w, /img/photo-1560_01-1280.webp 1280w" sizes="(min-width: 960px) 40vw, 100vw" alt="A wide autumn field under a deep blue sky, with a distant steel sculpture on the horizon." width="1280" height="1949" loading="lazy">
+      </figure>
+      <div class="clients-copy">
+        <h2 id="clients-title">What your clients see</h2>
+        <p>A clean gallery on your own domain, with nothing to sign up for.</p>
+        <dl class="features">
+          <div>
+            <dt>Private when you need it</dt>
+            <dd>Each gallery is public, link-only or password-protected, with an optional expiry date. Archive a client and their galleries lock; unarchive and they're back.</dd>
+          </div>
+          <div>
+            <dt>Full-resolution downloads</dt>
+            <dd>Clients download the original files, not a compressed copy.</dd>
+          </div>
+          <div>
+            <dt>Fast on any connection</dt>
+            <dd>Every photo is resized to WebP and AVIF at several widths, with a blurred preview while it loads.</dd>
+          </div>
+          <div>
+            <dt>Your name stays on the file</dt>
+            <dd>Camera data, copyright and credit (EXIF and XMP) are kept in the resized copies. Most galleries strip them.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="build wrap ruled" aria-labelledby="build-title">
+      <div class="build-intro">
+        <h2 id="build-title">What you build with</h2>
+        <p>Everything the admin can do, you can do from code. The API comes with an OpenAPI spec, scoped API keys, a typed TypeScript SDK and a CLI.</p>
+      </div>
+
+      <div class="examples">
+        <article class="example">
+          <h3>Upload from the terminal</h3>
+          <p>Point it at a Lightroom or Capture One export. Run it again later and only new or edited files are sent, from any computer.</p>
+<pre><code><span class="prompt">$</span> npx fotoree push ./export -g smith-wedding \
+    --create --client jane@example.com \
+    --visibility password --password confetti</code></pre>
+        </article>
+
+        <article class="example">
+          <h3>Script it in TypeScript</h3>
+          <p>Typed from the OpenAPI spec, with no dependencies. Runs on Node, Bun, Deno and edge runtimes.</p>
+<pre><code>import { Fotoree } from "@fotoree/sdk";
+
+const fotoree = new Fotoree({ baseUrl, apiKey });
+const photo = await fotoree.photos.upload(galleryId, { file });
+await fotoree.photos.waitUntilReady(photo.id);</code></pre>
+        </article>
+
+        <article class="example">
+          <h3>React when photos are ready</h3>
+          <p>Signed webhooks for photos, galleries, clients and downloads, retried for a day if your endpoint is down.</p>
+<pre><code>const event = await verifyWebhook(body, headers, secret);
+
+if (event.type === "photo.ready") {
+  await emailClient(event.data.id);
+}</code></pre>
+        </article>
+
+        <article class="example">
+          <h3>Change how photos are processed</h3>
+          <p>Set the sizes and quality, add a watermark, or edit each photo with sharp before it's resized.</p>
+<pre><code>export default defineConfig({
+  images: {
+    widths: [320, 800, 1600, 2400],
+    watermark: { image: "public/mark.png", position: "bottom-right" },
+  },
+});</code></pre>
+        </article>
+      </div>
+    </section>
+
+    <section class="open wrap ruled" aria-labelledby="open-title">
+      <h2 id="open-title">Open source, with hosting later</h2>
+      <dl class="facts">
+        <div>
+          <dt>License</dt>
+          <dd>The app is AGPL-3.0. The SDK and CLI are MIT, so you can build anything on them.</dd>
+        </div>
+        <div>
+          <dt>Where it runs</dt>
+          <dd>Your own Google Cloud project, set up with Terraform. A Docker install is planned.</dd>
+        </div>
+        <div>
+          <dt>Hosting</dt>
+          <dd>A hosted version is planned for people who would rather not run servers. Same features, nothing held back.</dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd>In use on a working photographer's site. The code opens to everyone at launch.</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="cta wrap ruled" aria-labelledby="cta-title">
+      <h2 id="cta-title">Be first to try it</h2>
+      <form class="waitlist" data-loops-form-id="YOUR_LOOPS_FORM_ID" novalidate>
+        <label for="email-footer">Email address</label>
+        <div class="waitlist-row">
+          <input id="email-footer" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="form-note" data-status aria-live="polite">One email when fotoree launches, plus the occasional build note.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap ruled">
+    <p>Photos by <a href="https://photography.erikamiguel.com">Erika Miguel</a>.</p>
+    <p>© 2026 fotoree</p>
+  </footer>
+</body>
+</html>
