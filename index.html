@@ -36,6 +36,28 @@
             <input id="email-hero" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
             <button type="submit">Join the waitlist</button>
           </div>
+          <fieldset class="survey" data-survey>
+            <legend>Optional: help decide whether fotoree gets a hosted version</legend>
+            <label for="tool-hero">What do you use for your portfolio or client galleries today?</label>
+            <select id="tool-hero" data-loops-prop="galleryTool">
+              <option value="">Choose one</option>
+              <option value="pixieset">Pixieset</option>
+              <option value="smugmug">SmugMug</option>
+              <option value="shootproof">ShootProof</option>
+              <option value="own-site">My own site</option>
+              <option value="none">Nothing yet</option>
+              <option value="other">Something else</option>
+            </select>
+            <label for="pay-hero">Would you pay for a hosted fotoree? (Plans aren't final.)</label>
+            <select id="pay-hero" data-loops-prop="wouldPay">
+              <option value="">Choose one</option>
+              <option value="10">Yes, around $10/month: a fotoree subdomain, 50 GB</option>
+              <option value="30">Yes, around $30/month: my own domain, 300 GB, 3 people</option>
+              <option value="maybe">Maybe</option>
+              <option value="no">No, I'd rather self-host</option>
+            </select>
+            <label class="check"><input type="checkbox" data-loops-prop="betaInterest" value="yes"> Save me a spot in the private beta</label>
+          </fieldset>
           <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
           <p class="form-note" data-status aria-live="polite">One email when fotoree launches, plus the occasional build note. Unsubscribe any time.</p>
         </form>
@@ -174,6 +196,28 @@ if (event.type === "photo.ready") {
           <input id="email-footer" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
           <button type="submit">Join the waitlist</button>
         </div>
+        <fieldset class="survey" data-survey>
+          <legend>Optional: help decide whether fotoree gets a hosted version</legend>
+          <label for="tool-footer">What do you use for your portfolio or client galleries today?</label>
+          <select id="tool-footer" data-loops-prop="galleryTool">
+            <option value="">Choose one</option>
+            <option value="pixieset">Pixieset</option>
+            <option value="smugmug">SmugMug</option>
+            <option value="shootproof">ShootProof</option>
+            <option value="own-site">My own site</option>
+            <option value="none">Nothing yet</option>
+            <option value="other">Something else</option>
+          </select>
+          <label for="pay-footer">Would you pay for a hosted fotoree? (Plans aren't final.)</label>
+          <select id="pay-footer" data-loops-prop="wouldPay">
+            <option value="">Choose one</option>
+            <option value="10">Yes, around $10/month: a fotoree subdomain, 50 GB</option>
+            <option value="30">Yes, around $30/month: my own domain, 300 GB, 3 people</option>
+            <option value="maybe">Maybe</option>
+            <option value="no">No, I'd rather self-host</option>
+          </select>
+          <label class="check"><input type="checkbox" data-loops-prop="betaInterest" value="yes"> Save me a spot in the private beta</label>
+        </fieldset>
         <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="form-note" data-status aria-live="polite">One email when fotoree launches, plus the occasional build note.</p>
       </form>
