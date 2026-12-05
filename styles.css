@@ -280,3 +280,27 @@ p { margin: 0; text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* Comparison */
+.compare { padding-block: var(--section); }
+.compare h2 { font-size: var(--step-3); }
+.compare > p:first-of-type { margin-top: 1rem; font-size: var(--step-1); color: var(--ink-soft); max-width: 46ch; }
+.table-scroll { margin-top: 2.5rem; overflow-x: auto; }
+.compare-table { width: 100%; min-width: 44rem; border-collapse: collapse; font-size: var(--step-0); }
+.compare-table th, .compare-table td {
+  padding: 0.9rem 1rem 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: top;
+}
+.compare-table thead th { font-weight: 700; border-bottom-color: var(--ink); }
+.compare-table tbody th { font-weight: 700; width: 12rem; }
+.compare-table td { color: var(--ink-soft); }
+.compare-table td:nth-child(2), .compare-table thead th:nth-child(2) {
+  background: var(--paper);
+  padding-left: 1rem;
+  color: var(--ink);
+  width: 18rem;
+}
+.table-note { margin-top: 1rem; font-size: var(--step--1); color: var(--ink-soft); }
+.compare-table td:nth-child(3), .compare-table thead th:nth-child(3) { padding-left: 1rem; }

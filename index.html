@@ -99,7 +99,7 @@
             "name": "How is fotoree different from Pixieset, SmugMug or ShootProof?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Those are hosted services you rent. fotoree is open source and runs in your own cloud account, so the photos and the code stay yours, and everything the admin does can be scripted through the API, CLI and webhooks. It's made for photographers who are comfortable in a terminal."
+              "text": "Those are hosted services you rent. fotoree is open source and runs in your own cloud account, so the photos and the code stay yours, and everything the admin does can be scripted through the API, CLI and webhooks. It doesn't sell prints or products, and it's made for photographers who are comfortable in a terminal."
             }
           },
           {
@@ -280,6 +280,76 @@ if (event.type === "photo.ready") {
       </div>
     </section>
 
+    <section class="compare wrap ruled" aria-labelledby="compare-title">
+      <h2 id="compare-title">How fotoree compares</h2>
+      <p>Pixieset, SmugMug and ShootProof are hosted services you rent. fotoree is software you run and build on. If you want a print store and no servers to look after, one of them may suit you better.</p>
+      <div class="table-scroll" role="region" aria-labelledby="compare-title" tabindex="0">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <td></td>
+              <th scope="col">fotoree</th>
+              <th scope="col">Pixieset</th>
+              <th scope="col">SmugMug</th>
+              <th scope="col">ShootProof</th>
+            </tr>
+          </thead>
+          <tbody>
+          <tr>
+            <th scope="row">Source code</th>
+            <td>Open: the app is AGPL-3.0, the SDK and CLI are MIT</td>
+            <td>Closed</td>
+            <td>Closed</td>
+            <td>Closed</td>
+          </tr>
+          <tr>
+            <th scope="row">Where your photos live</th>
+            <td>Your own Google Cloud project</td>
+            <td>Pixieset's servers</td>
+            <td>SmugMug's servers</td>
+            <td>ShootProof's servers</td>
+          </tr>
+          <tr>
+            <th scope="row">What you pay</th>
+            <td>Nothing for the software. Google Cloud usually costs $12–20 a month</td>
+            <td>Monthly or yearly plan</td>
+            <td>Monthly or yearly plan</td>
+            <td>Monthly or yearly plan</td>
+          </tr>
+          <tr>
+            <th scope="row">Who runs the servers</th>
+            <td>You, with a setup script that takes about 20 minutes</td>
+            <td>Pixieset</td>
+            <td>SmugMug</td>
+            <td>ShootProof</td>
+          </tr>
+          <tr>
+            <th scope="row">Public API</th>
+            <td>Yes, with an OpenAPI spec and scoped keys</td>
+            <td>No official API</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">CLI and TypeScript SDK</th>
+            <td>Yes</td>
+            <td>No</td>
+            <td>No</td>
+            <td>No</td>
+          </tr>
+          <tr>
+            <th scope="row">Print and product sales</th>
+            <td>No</td>
+            <td>Yes</td>
+            <td>Yes</td>
+            <td>Yes</td>
+          </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">Checked December 2026. Plans and features change, so check each service's site before deciding.</p>
+    </section>
+
     <section class="open wrap ruled" aria-labelledby="open-title">
       <h2 id="open-title">Open source, with hosting later</h2>
       <dl class="facts">
@@ -319,7 +389,7 @@ if (event.type === "photo.ready") {
           </div>
           <div>
             <dt>How is fotoree different from Pixieset, SmugMug or ShootProof?</dt>
-            <dd>Those are hosted services you rent. fotoree is open source and runs in your own cloud account, so the photos and the code stay yours, and everything the admin does can be scripted through the API, CLI and webhooks. It's made for photographers who are comfortable in a terminal.</dd>
+            <dd>Those are hosted services you rent. fotoree is open source and runs in your own cloud account, so the photos and the code stay yours, and everything the admin does can be scripted through the API, CLI and webhooks. It doesn't sell prints or products, and it's made for photographers who are comfortable in a terminal.</dd>
           </div>
           <div>
             <dt>Does fotoree keep EXIF and copyright metadata?</dt>
