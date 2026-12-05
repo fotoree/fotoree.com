@@ -257,6 +257,11 @@ p { margin: 0; text-wrap: pretty; }
 .facts dt { font-weight: 700; }
 .facts dd { margin: 0; color: var(--ink-soft); max-width: 60ch; }
 
+/* FAQ */
+.faq { padding-block: var(--section); }
+.faq h2 { font-size: var(--step-3); }
+.faq .features { max-width: 44rem; }
+
 /* Final CTA */
 .cta { padding-block: var(--section); }
 .cta .waitlist { margin-top: 1.5rem; }

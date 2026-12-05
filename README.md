@@ -11,6 +11,16 @@ HTML, CSS and a little JavaScript; no build step and no dependencies.
 | `img/` | Photos (WebP, metadata stripped) and `og.jpg` for link previews |
 | `fonts/` | Schibsted Grotesk and Spline Sans Mono (SIL Open Font License), served from this site so visitors aren't sent to Google Fonts |
 | `vercel.json` | Caching and security headers |
+| `robots.txt`, `sitemap.xml` | Let search engines and AI crawlers in, and list the page |
+| `llms.txt` | A plain-text summary of fotoree for AI assistants. Keep it in step with the page |
+
+## Search and AI answers
+
+The page carries structured data (JSON-LD in `<head>`) describing fotoree, plus an FAQ
+whose questions and answers are repeated in that JSON-LD. When you change an FAQ answer or
+a fact on the page, change it in the JSON-LD and `llms.txt` too, and update `<lastmod>` in
+`sitemap.xml`. At launch, add the GitHub repo and npm packages to the JSON-LD (`sameAs`
+on the organization, `codeRepository` on the app) and to `llms.txt`.
 
 ## Run it locally
 

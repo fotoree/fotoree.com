@@ -8,7 +8,121 @@
   <meta property="og:title" content="fotoree: client galleries you can script">
   <meta property="og:description" content="Open-source portfolio and client galleries for photographers who write code.">
   <meta property="og:image" content="https://fotoree.com/img/og.jpg">
-  <meta property="og:url" content="https://fotoree.com">
+  <meta property="og:url" content="https://fotoree.com/">
+  <link rel="canonical" href="https://fotoree.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="fotoree">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="fotoree for language models">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://fotoree.com/#org",
+        "name": "fotoree",
+        "url": "https://fotoree.com/",
+        "logo": "https://fotoree.com/apple-touch-icon.png"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://fotoree.com/#website",
+        "name": "fotoree",
+        "url": "https://fotoree.com/",
+        "publisher": {
+          "@id": "https://fotoree.com/#org"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://fotoree.com/#app",
+        "name": "fotoree",
+        "url": "https://fotoree.com/",
+        "description": "An open-source portfolio and photo delivery app for photographers who write code. Push an export from the terminal, send clients a private gallery, and build on it with an API.",
+        "applicationCategory": "MultimediaApplication",
+        "applicationSubCategory": "Photo gallery and client delivery",
+        "operatingSystem": "Web; self-hosted on Google Cloud",
+        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Public portfolio",
+          "Public, link-only or password-protected client galleries with optional expiry",
+          "Full-resolution downloads",
+          "WebP and AVIF at several widths with blurred previews",
+          "EXIF and XMP metadata kept in resized copies",
+          "REST API with an OpenAPI spec and scoped API keys",
+          "TypeScript SDK and CLI",
+          "Signed webhooks",
+          "Watermarks"
+        ],
+        "image": "https://fotoree.com/img/og.jpg",
+        "publisher": {
+          "@id": "https://fotoree.com/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://fotoree.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is fotoree?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "fotoree is an open-source portfolio and client gallery app for photographers who write code. You get a public portfolio, private client galleries, and an API, CLI and TypeScript SDK to automate both."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is fotoree free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The software is free and open source: the app is AGPL-3.0, and the SDK and CLI are MIT. You pay Google Cloud to run it, usually $12–20 a month for a small portfolio with a few client galleries a month, almost all of it the database."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I self-host fotoree?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Self-hosting is how fotoree runs today. A setup script creates everything in your own Google Cloud project with Terraform, in about 20 minutes. A Docker install is planned."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is fotoree different from Pixieset, SmugMug or ShootProof?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Those are hosted services you rent. fotoree is open source and runs in your own cloud account, so the photos and the code stay yours, and everything the admin does can be scripted through the API, CLI and webhooks. It's made for photographers who are comfortable in a terminal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does fotoree keep EXIF and copyright metadata?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Camera data, copyright and credit (EXIF and XMP) are kept in every resized WebP and AVIF copy, not only in the original."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it work with Lightroom or Capture One?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Export from either as usual, then push the export folder with the fotoree CLI. Run it again later and only new or edited files are uploaded."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <meta name="theme-color" content="#E3E6E1">
   <link rel="icon" href="/favicon.png" type="image/png" sizes="48x48">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -185,6 +299,36 @@ if (event.type === "photo.ready") {
           <dt>Status</dt>
           <dd>In use on a working photographer's site. The code opens to everyone at launch.</dd>
         </div>
+      </dl>
+    </section>
+
+    <section class="faq wrap ruled" aria-labelledby="faq-title">
+      <h2 id="faq-title">Questions</h2>
+      <dl class="features">
+          <div>
+            <dt>What is fotoree?</dt>
+            <dd>fotoree is an open-source portfolio and client gallery app for photographers who write code. You get a public portfolio, private client galleries, and an API, CLI and TypeScript SDK to automate both.</dd>
+          </div>
+          <div>
+            <dt>Is fotoree free?</dt>
+            <dd>The software is free and open source: the app is AGPL-3.0, and the SDK and CLI are MIT. You pay Google Cloud to run it, usually $12–20 a month for a small portfolio with a few client galleries a month, almost all of it the database.</dd>
+          </div>
+          <div>
+            <dt>Can I self-host fotoree?</dt>
+            <dd>Yes. Self-hosting is how fotoree runs today. A setup script creates everything in your own Google Cloud project with Terraform, in about 20 minutes. A Docker install is planned.</dd>
+          </div>
+          <div>
+            <dt>How is fotoree different from Pixieset, SmugMug or ShootProof?</dt>
+            <dd>Those are hosted services you rent. fotoree is open source and runs in your own cloud account, so the photos and the code stay yours, and everything the admin does can be scripted through the API, CLI and webhooks. It's made for photographers who are comfortable in a terminal.</dd>
+          </div>
+          <div>
+            <dt>Does fotoree keep EXIF and copyright metadata?</dt>
+            <dd>Yes. Camera data, copyright and credit (EXIF and XMP) are kept in every resized WebP and AVIF copy, not only in the original.</dd>
+          </div>
+          <div>
+            <dt>Does it work with Lightroom or Capture One?</dt>
+            <dd>Yes. Export from either as usual, then push the export folder with the fotoree CLI. Run it again later and only new or edited files are uploaded.</dd>
+          </div>
       </dl>
     </section>
 
